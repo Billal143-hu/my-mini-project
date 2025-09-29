@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Service Request - Tafo Metropolitan Assembly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>IT Service Request Form</h2>
+        <form action="process_request.php" method="POST">
+            <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" name="requester_name" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Department</label>
+                <select class="form-select" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="Administration">Administration</option>
+                    <option value="Finance">Finance</option>
+                    <option value="Works">Works Department</option>
+                    <option value="Health">Health</option>
+                    <!-- Add other departments -->
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Issue Type</label>
+                <select class="form-select" name="issue_type" required>
+                    <option value="">Select Issue Type</option>
+                    <option value="Hardware">Hardware Problem</option>
+                    <option value="Software">Software Installation</option>
+                    <option value="Network">Network Issues</option>
+                    <option value="Email">Email Problems</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Problem Description</label>
+                <textarea class="form-control" name="issue_description" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Request</button>
+        </form>
+    </div>
+</body>
+</html>
